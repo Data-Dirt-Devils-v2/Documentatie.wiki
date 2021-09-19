@@ -10,12 +10,34 @@ Het onderzoek richt zich op het vinden van een passend relationeel-databasemanag
 > Welk relationeel-databasemanagementsysteem kan het beste toegepast worden voor een pizzeria-restaurantketen. 
 
 # 2. Theoretisch kader
+In dit hoofdstuk wordt voor iedere deelvraag de onderbouwing, onderzoeksstrategie en grenzen beschreven. Elke methode die wordt gebruikt behoort tot een bepaalt type onderzoeksstrategie van het DOT framework, en bestaat uit de volgende strategieën:
+* Library - Wat is er al gedaan en welke theorie is er beschikbaar
+* Field - Verwachtingen van de eindgebruikers en applicatie context onderzoeken
+* Lab - Het onderzoeken en testen van onderdelen of concepten van het eindproduct
+* Showroom - Het testen van ideeën in relatie tot bestaand werk
+* Workshop - Het onderzoeken van mogelijkheden om meer inzicht te creëren
+
+> Welk relationeel-databasemanagementsysteem kan het beste toegepast worden voor een pizzeria-restaurantketen.
+
+Tijdens dit onderzoek gaan we 4 relationele-databasemanagementsystemen (RDBMS) onderzoeken. Deze systemen zijn gekozen in onderzoek van Solid IT (2021) over DB-Engines Ranking, vernomen van Wikipedia.  Dit onderzoek is gebaseerd van deze informatiebronnen:
+* Aantal vermeldingen in zoekopdrachten van zoekmachines
+* Frequentie van zoekopdrachten
+* Aantal gerelateerde vragen en het aantal geïnteresseerde gebruikers
+* Aantal vacatures
+* Aantal profielen in professionele netwerken
+* Aantal vermeldingen in sociale netwerken
+
+Er is gekozen voor 4 managementsystemen gezien de duur van het project erg krap is, en er zijn 300+ verschillende RDBMS. Om deze reden zullen we de 4 meest populaire RDBMS kiezen, omdat meeste mensen wel van hebben gehoord/mee hebben gewerkt.
+
+Dit onderzoek zal de 4 gekozen RDBMS verder onderzoeken en een besluit te nemen op basis van meerdere criteria.
+
+
 # 3. Onderzoeksopzet
 # 4. Resultaten
 # 5. Conclusie
 # 6. Aanbevelingen
 # Literatuurlijst
-[Database ranking](https://en.wikipedia.org/wiki/DB-Engines_ranking)
+Solid IT. (2021, 1 September). DB-Engines Ranking. DB-Engines. https://db-engines.com/en/ranking
 
 [Database vergelijking](https://db-engines.com/en/system/Microsoft+SQL+Server%3BMySQL%3BOracle%3BPostgreSQL)
 # Bijlagen
