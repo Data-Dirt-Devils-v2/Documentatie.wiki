@@ -7,7 +7,7 @@ Het doel van Super Mario Pizza Bros is de beste te zijn. Om dat te bereiken wil 
 Om toekomstige uitbreidingen makkelijker te ondersteunen heeft Mario besloten om data te gaan optimaliseren en centraliseren. In de huidige situatie worden gegevens niet optimaal verwerkt waardoor er veel foutieve data en dubbele data bestaat. 
 
 Het onderzoek richt zich op het vinden van een passend relationeel-databasemanagementsysteem. De hoofdvraag van dit onderzoek is dan als volgt: 
-Welk relationeel-databasemanagementsysteem kan het beste toegepast worden voor een pizzeria-restaurantketen. 
+> Welk relationeel-databasemanagementsysteem kan het beste toegepast worden voor een pizzeria-restaurantketen. 
 
 # 2. Theoretisch kader
 # 3. Onderzoeksopzet
