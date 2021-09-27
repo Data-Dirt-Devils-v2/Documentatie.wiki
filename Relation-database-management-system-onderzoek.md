@@ -29,15 +29,28 @@ Tijdens dit onderzoek gaan we 4 relationele-databasemanagementsystemen (RDBMS) o
 
 Er is gekozen voor 4 managementsystemen gezien de duur van het project erg krap is, en er zijn 300+ verschillende RDBMS. Om deze reden zullen we de 4 meest populaire RDBMS kiezen, omdat meeste mensen wel van hebben gehoord/mee hebben gewerkt.
 
-Dit onderzoek zal de 4 gekozen RDBMS verder onderzoeken en een besluit te nemen op basis van meerdere criteria.
-
+Dit onderzoek zal de 4 gekozen RDBMS verder onderzoeken en een besluit te nemen op basis van meerdere criteria. De criteria zijn als volgt: 
+* Kosten
+* Triggers
+* Stored procedures (Voor snellere sql queries) 
+* Max opslag capaciteit
+* Besturingssysteem compatibiliteiten
 
 # 3. Onderzoeksopzet
+
+
 # 4. Resultaten
+
+
 # 5. Conclusie
+
+
 # 6. Aanbevelingen
+
+
 # Literatuurlijst
 Solid IT. (2021, 1 September). DB-Engines Ranking. DB-Engines. https://db-engines.com/en/ranking
 
 [Database vergelijking](https://db-engines.com/en/system/Microsoft+SQL+Server%3BMySQL%3BOracle%3BPostgreSQL)
+
 # Bijlagen
