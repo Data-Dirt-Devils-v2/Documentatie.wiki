@@ -37,7 +37,7 @@ Dit onderzoek zal de 4 gekozen RDBMS verder onderzoeken en een besluit te nemen 
 * Besturingssysteem compatibiliteiten
 
 # 3. Onderzoeksopzet
-
+Tijdens dit onderzoek is voornamelijk een literatuurstudie uitgevoerd. Deze studies zijn uitgevoerd per besluit criteria en per database. Een voorbeeld hoe er gezocht werd was “MySQL cost”. Als de steekwoorden niet hielpen om antwoorden te vinden, dan werd vanuit de gevonden resultaten nieuwe steekwoorden gekozen. De gevonden informatiebronnen worden in de literatuurlijst dan opgenomen, hiermee kan het onderzoek herhaald kan worden. 
 
 # 4. Resultaten
 
