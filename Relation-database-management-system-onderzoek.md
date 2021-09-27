@@ -1,4 +1,6 @@
 # Samenvatting
+
+
 # 1. Inleiding
 Super Mario Pizza Bros is een restaurantketen die zich voornamelijk richt op klanten voorzien van kwalitatieve en smaakvolle maaltijden, en een goede belevenis binnen de winkels. 
 
@@ -33,14 +35,13 @@ Dit onderzoek zal de 4 gekozen RDBMS verder onderzoeken en een besluit te nemen 
 * Kosten
 * Triggers
 * Stored procedures (Voor snellere sql queries) 
-* Max opslag capaciteit
+* Opslag capaciteit
 * Besturingssysteem compatibiliteiten
 
 # 3. Onderzoeksopzet
 Tijdens dit onderzoek is voornamelijk een literatuurstudie uitgevoerd. Deze studies zijn uitgevoerd per besluit criteria en per database. Een voorbeeld hoe er gezocht werd was “MySQL cost”. Als de steekwoorden niet hielpen om antwoorden te vinden, dan werd vanuit de gevonden resultaten nieuwe steekwoorden gekozen. De gevonden informatiebronnen worden in de literatuurlijst dan opgenomen, hiermee kan het onderzoek herhaald kan worden. 
 
 # 4. Resultaten
-
 
 # 5. Conclusie
 
@@ -51,6 +52,18 @@ Tijdens dit onderzoek is voornamelijk een literatuurstudie uitgevoerd. Deze stud
 # Literatuurlijst
 Solid IT. (2021, 1 September). DB-Engines Ranking. DB-Engines. https://db-engines.com/en/ranking
 
+Oracle Corporation. (z.d.). MySQL products. MySQL. https://www.mysql.com/products/
+
+Oracle Corporation and/or its affiliates. (z.d.). MySQL 8.0 Reference Manual. Reference Manual. Geraadpleegd op 27 september 2021, van https://dev.mysql.com/doc/refman/8.0/en/
+
 [Database vergelijking](https://db-engines.com/en/system/Microsoft+SQL+Server%3BMySQL%3BOracle%3BPostgreSQL)
+
+[Bestaand onderzoek](https://www.altexsoft.com/blog/business/comparing-database-management-systems-mysql-postgresql-mssql-server-mongodb-elasticsearch-and-others/)
+
+[Voor/nadelen van MSSQL & Oracle](https://www.techwalla.com/articles/advantages-disadvantages-of-microsoft-sql)
+
+[Voor/nadelen PostgreSQL](https://www.javatpoint.com/postgresql-features)
+
+[Voor/nadelen MySQL](https://www.javatpoint.com/mysql-features)
 
 # Bijlagen
