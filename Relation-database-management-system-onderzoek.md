@@ -66,4 +66,6 @@ Oracle Corporation and/or its affiliates. (z.d.). MySQL 8.0 Reference Manual. Re
 
 [Voor/nadelen MySQL](https://www.javatpoint.com/mysql-features)
 
+[Wikipedia comparison](https://en.wikipedia.org/wiki/Comparison_of_relational_database_management_systems#Operating_system_support)
+
 # Bijlagen
