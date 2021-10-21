@@ -294,6 +294,7 @@ PostgreSQL werkt met onderstaande besturingssystemen:
 * Solaris 
 * Tru64 Unix 
 * UnixWare 
+
 Echter werkt in het algemeen PostgreSQL met onderstaande CPU-architecturen meestal altijd: 
 * x86  
 * x86_64  
