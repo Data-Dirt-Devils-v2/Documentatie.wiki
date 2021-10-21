@@ -44,7 +44,13 @@ Tijdens dit onderzoek is voornamelijk een literatuurstudie uitgevoerd. Deze stud
 # 4. Resultaten
 
 # 5. Conclusie
+### Welke database is het meest geschikt voor Super Mario’s Pizzeria? 
 
+Om de hoofdvraag van ons onderzoek te beantwoorden moeten we ons eerst afvragen aan welke specificaties de database van Super Mario's Pizza's moet voldoen om daadwerkelijk gezien te worden als meest geschikt. Wij hebben geconcludeerd dat de database van SMP gratis beschikbaar moet zijn omdat Super Mario's Pizza's van origine een kleine keten is met weinig budget voor uitbreiding. Bij het investeren in het overnemen van de concurrentie heeft management besloten dat daar de focus ligt. Het opbouwen van een solide managementsysteem en onderliggende database moet dan dus ook het liefst zo goedkoop mogelijk. Daarnaast is het voor Super Mario's Pizza's belangrijk dat er gemakkelijk uitgebreid kan worden. Het uitbreiden van een database en het daarbij horende systeem moet dus veel mogelijkheden bieden. Als laatste hebben we geconcludeerd dat, omdat we geen kennis hebben over het besturingssysteem van Super Mario's Pizza's, de database compatibel moet zijn met zoveel mogelijk besturingssystemen.  
+
+Omwille van deze punten hebben we geconcludeerd dat MySQL, MSSQL en Oracle niet voldoen aan de gestelde specificaties van Super Mario's Pizza's. Ten eerste zijn deze databases deels of in het geval van Oracle alleen verkrijgbaar in abonnementsvorm. Ten tweede biedt MSSQL wel de mogelijkheid tot uitbreiding maar gaat dit gepaard met het uitbreiden van het abonnement en zal Super Mario's Pizza's hiervoor een consultant of specialist voor moeten raadplegen. Ten laatste hebben we geconcludeerd dat MSSQL niet voldoet omdat het in alle compleetheid uitsluitend beschikbaar is op Microsoft Windows 8 en hoger. MySQL en het aangeboden Oracle pakket bieden wat dat betreft meer mogelijkheden maar moeten het afleggen tegen PostgreSQL. 
+
+Naar aanleiding van onze onderzoeksresultaten zijn we tot de conclusie gekomen dat de database PostgreSQL op alle fronten het meest geschikt is voor Super Mario's Pizza's. Ten eerste is PostgreSQL volledig gratis, geen kleine lettertjes of abonnementen die afgesloten moeten worden. Ten tweede biedt PostgreSQL gemakkelijk uitbreiding aan mocht het nodig zijn zonder dat hiervoor nieuwe services of abonnementen aangewend moeten worden. Ten laatste is PostgreSQL veruit het meest compatibel met allerlei OS, mocht hier ooit binnen Super Mario's Pizza's de behoefte voor zijn. 
 
 # 6. Aanbevelingen
 
