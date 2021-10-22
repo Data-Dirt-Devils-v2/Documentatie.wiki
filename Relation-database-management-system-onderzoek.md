@@ -86,6 +86,8 @@ Block size | Maximum datafile size | Maximum database size
 * Solaris
 
 ### Populaire gebruiksgevallen
+Oracle heeft een super optimalisatie op het gebied van grote databases. Oracle kan namelijk makkelijk rebuild indexering makkelijk uitvoeren en een groot resultaat bieden voor de snelheid van het project. Verder kun je bij Oracle altijd met problemen naar de community om makkelijk voor expert support vragen vergelijken bij open source databases.
+Door deze kenmerking kan een bedrijf makkelijk beginnen met de standaard SQL queries en hebben ze een enorme community met bijna perfecte kennis over hoe alles werkt en hoe je problemen aanpakt.
 
 ### Samenvatting
 Kosten Min | Kosten Max | Triggers | Stored procedure | Opslag | Besturingssystemen
